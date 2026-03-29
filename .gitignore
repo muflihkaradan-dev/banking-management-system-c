@@ -1,0 +1,17 @@
+# Ignore compiled binaries and object files
+bms
+a.out
+*.o
+*.bin
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE folders
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*~
